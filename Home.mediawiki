@@ -14,7 +14,7 @@ an entry that points to the ./lib directory under your DigTech install. Use this
 # Open /etc/php.ini in your favorite editor
 # Search for: include_path
 # Modify the entry similar to this
-* include_path=".:&ltpath to piaware-tools&gt;/DigTech/lib"
+* include_path=".:&lt;path to piaware-tools&gt;/DigTech/lib"
 
 === Create the DigTech INI File ===
 The DigTech tools use /etc/digtech.ini for configuration options. You will need to create a file using the steps and template below.
