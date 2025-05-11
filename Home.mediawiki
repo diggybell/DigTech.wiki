@@ -6,7 +6,48 @@ or need other general application services such as logging or configuration mana
 
 == Getting Started ==
 All you need to do to begin using DigTech is to modify your include_path to the ./lib directory under the DigTech install
-and create your INI file in /etc. Each source file that will use DigTech should have these two files included as shown
+and create your INI file in /etc.
+
+=== Setting Include Path ===
+The /etc/php.ini file contains an entry for include_path which controls where PHP looks for additional source. This should include
+an entry that points to the ./lib directory under your DigTech install. Use this command to edit php.ini.
+# Open /etc/php.ini in your favorite editor
+# Search for: include_path
+# Modify the entry similar to this
+* include_path=".:&ltpath to piaware-tools&gt;/DigTech/lib"
+
+=== Create the DigTech INI File ===
+The DigTech tools use /etc/digtech.ini for configuration options. You will need to create a file using the steps and template below.
+```
+sudo vi /etc/digtech.ini
+```
+
+Put the following text in the file with the changes where indicated.
+```
+[db-piaware]
+host=localhost
+port=3306
+username=<your mysql user>
+password=<your mysql password>
+schema=piaware
+
+[db-faa]
+host=localhost
+port=3306
+username=<your mysql user>
+password=<your mysql password>
+schema=faa
+
+[logging]
+enabled=true
+debug_enabled=true
+warning_enabled=true
+error_enabled=true
+file_name=/tmp/digtech-debug.log
+```
+
+=== Including DigTech Tools ===
+Each source file that will use DigTech should have these two files included as shown
 below.
 
 ```
