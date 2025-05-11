@@ -8,3 +8,8 @@ or need other general application services such as logging or configuration mana
 Full instructions for installation and configuration are available here.
 
 [[Installation|Installation and Usage]]
+
+== Technical Documentation ==
+Full technical documentation on DigTech Tools is available at the link below.
+
+[https://doxygen.diggybell.com/digtech Doxygen Documentation]
