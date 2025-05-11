@@ -6,4 +6,5 @@ or need other general application services such as logging or configuration mana
 
 == Installation ==
 Full instructions for installation and configuration are available here.
+
 [[Installation|Installation and Usage]]
