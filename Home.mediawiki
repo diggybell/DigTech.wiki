@@ -9,6 +9,20 @@ Full instructions for installation and configuration are available here.
 
 [[Installation|Installation and Usage]]
 
+== Services ==
+DigTech provides core functionality for several application services. These can be used in your applications without
+major difficulty.
+
+=== Event Manager ===
+Event Manager service with a plug-in architecture to add your custom functionality.
+
+[[EventManager|Event Manager]]
+
+=== Message Store ===
+Persistent Message Store for HTTP/HTTPS messages to ensure delivery and allow tracking of statistics.
+
+[[MesssageStore|Message Store]]
+
 == Technical Documentation ==
 Full technical documentation on DigTech Tools is available at the link below.
 
